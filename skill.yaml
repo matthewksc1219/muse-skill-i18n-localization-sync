@@ -1,0 +1,5 @@
+name: i18n_localization_sync
+title: 三語本地化同步 i18n Localization Sync
+description: 核對繁體中文（香港用字）、簡體中文、英文介面文字齊全一致，追蹤缺譯、過時譯文同佔位符錯誤。
+category: Development
+include_in_prompt: true
